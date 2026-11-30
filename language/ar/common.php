@@ -66,7 +66,6 @@ $lang = array_merge($lang, array(
 	'ACCOUNT_DEACTIVATED'			=> 'تم إيقاف حسابك يدويًا وإدارة المنتدى فقط هي القادرة على إعادة تفعيله',
 	'ACP'							=> 'لوحة التحكم الرئيسية',
 	'ACP_SHORT'						=> 'الإدارة',
-	'ACTIVATION_ALREADY_SENT'		=> 'أٌرسل بريد التفعيل إلى عنوانك البريدي، بإمكانك المحاولة بعد 24 ساعة،  إذا استمرت مشاكل التفعيل بالظهور لديك تواصل مع أحد مديري المنتدى.',
 	'ACTIVE'						=> 'نشط',
 	'ACTIVE_ERROR'					=> 'حسابك معطل الآن. الرجاء تفعيل حسابك ثم حاول الدخول مرة أخرى. إذا واجهت أية مشاكل راجع مدير المنتدى.',
 	'ADMINISTRATOR'					=> 'المدير العام',
@@ -103,7 +102,7 @@ $lang = array_merge($lang, array(
 	'AUTH_PROVIDER_OAUTH_SERVICE_BITLY'						=> 'Bitly',
 	'AUTH_PROVIDER_OAUTH_SERVICE_FACEBOOK'					=> 'Facebook',
 	'AUTH_PROVIDER_OAUTH_SERVICE_GOOGLE'					=> 'Google',
-	'AUTH_PROVIDER_OAUTH_SERVICE_TWITTER'					=> 'Twitter',
+	'AUTH_PROVIDER_OAUTH_SERVICE_TWITTER'					=> 'X',
 	'AUTH_PROVIDER_OAUTH_TOKEN_ERROR_NOT_STORED'			=> 'لم يتم تخزين رمز OAuth.',
 	'AUTH_PROVIDER_OAUTH_TOKEN_ERROR_INCORRECTLY_STORED'	=> 'رمز OAuth تم تخزينه بشكل خاطئ.',
 	'AVATAR_DISALLOWED_CONTENT'		=> 'تم إبطال عملية الرفع للشك بأن الملف المرفوع ملف ضار',
@@ -360,6 +359,7 @@ $lang = array_merge($lang, array(
 		6	=> 'لا زوار',
 		),
 	'G_ADMINISTRATORS'			=> 'المدير العام',
+	'G_AI_CRAWLERS'				=> 'زواحف AI',
 	'G_BOTS'					=> 'محركات البحث',
 	'G_GUESTS'					=> 'الزوار',
 	'G_REGISTERED'				=> 'الأعضاء',
@@ -544,6 +544,10 @@ $lang = array_merge($lang, array(
 	'NOTIFICATION_TOPIC_IN_QUEUE'		=> '<strong>طلب موافقة على موضوع</strong> من %1$s:',
 	'NOTIFICATION_TYPE_NOT_EXIST'		=> 'نوع الإشعار "%s" مفقود من ملفات النظام.',
 	'NOTIFICATION_ADMIN_ACTIVATE_USER'	=> '<strong>اجراء مطلوب</strong> عضوية معطله او عضويه جديدة ”%1$s“',
+	'NOTIFICATION_UPDATE_CRITICAL'		=> '<strong>تحديث phpBB %2$s متاح - تحديث ضروري مطلوب</strong>: يعمل منتداك بإصدار %1$s، ويجب تثبيت إصدار جديد يتضمن إصلاحات أمنية ضرورية على الفور.',
+	'NOTIFICATION_UPDATE_MAINTENANCE'	=> '<strong>تحديث phpBB %2$s متاح</strong>: يعمل منتداك بإصدار %1$s وهناك إصدار جديد متاح.',
+	'NOTIFICATION_UPDATE_SECURITY'		=> '<strong>تحديث phpBB %2$s متاح - تحديث أمني</strong>: يعمل منتداك بإصدار %1$s وهناك إصدار جديد يتضمن إصلاحات أمنية متاحة. نوصي بتحديث منتداك للحفاظ عليه آمنًا و محميًا.',
+
 	// Used in conjunction with NOTIFICATION_BOOKMARK and NOTIFICATION_POST.
 	'NOTIFICATION_MANY_OTHERS'			=> 'أخرى',
 	'NOTIFICATION_X_OTHERS'				=> array(
@@ -913,7 +917,7 @@ $lang = array_merge($lang, array(
 		2	=> 'عدد الأعضاء <strong>%d</strong>',
 		),
 	'TRACKED_PHP_ERROR'	=> 'أخطاء تتبع PHP: %s',
-	'TWITTER'			=> 'Twitter',
+	'TWITTER'			=> 'X',
 
 	'UNABLE_GET_IMAGE_SIZE'	=> 'لم يتمكن من تحديد أبعاد الصورة',
 	'UNABLE_TO_DELIVER_FILE'=> 'غير قادر على توصيل الملف',

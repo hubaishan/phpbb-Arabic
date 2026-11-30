@@ -611,6 +611,7 @@ $lang = array_merge($lang, array(
 	'LOG_TOPIC_TYPE_CHANGED'	=> '<strong>تغيير نوع الموضوع</strong><br />» %s',
 	'LOG_UNLOCK'				=> '<strong>فتح الموضوع</strong><br />» %s',
 	'LOG_UNLOCK_POST'			=> '<strong>فتح المشاركة</strong><br />» %s',
+	'LOG_VERSION_CHECK_FAIL'	=> '<strong>فشل فحص الإصدار</strong>',
 
 	'LOG_DISALLOW_ADD'		=> '<strong>إضافة اسم مستخدم ممنوع</strong><br />» %s',
 	'LOG_DISALLOW_DELETE'	=> '<strong>حذف اسم مستخدم ممنوع</strong>',

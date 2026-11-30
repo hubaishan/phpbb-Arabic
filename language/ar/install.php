@@ -50,7 +50,7 @@ $lang = array_merge($lang, array(
 
 	// Support page
 	'SUPPORT_TITLE'		=> 'الدعم',
-	'SUPPORT_BODY'		=> 'الدعم الكامل سيتم تقديمه للنسخة المستقرة الحالية من phpBB3، مجانًا. هذا يتضمن:</p><ul><li>التركيب</li><li>الإعداد</li><li>الأسئلة التقنية</li><li>المشاكل المتعلقة بالثغرات المحتملة في البرنامج</li><li>الترقية من النسخ المرشحة إلى آخر نسخة مستقرة</li><li>التحويل من phpBB2.0.x إلى phpBB3</li><li>التحويل من أنواع منتديات أخرى إلى phpBB3 (يرجى الاطلاع على <a href="https://www.phpbb.com/community/viewforum.php?f=486">منتدى التحويل</a>)</li></ul><p>نحن نشجع المستخدمين الذين مازالوا يعملون على نسخة تجريبية من phpBB3 أن يقوموا باستبدال نسخهم بتثبيت أحدث نسخة.</p><h2>الإضافات - الستايلات</h2><p>للمسائل المتعلقة بالإضافات، يرجى الكتابة في <a href="https://www.phpbb.com/community/viewforum.php?f=451">منتدى الإضافات</a> المناسب.<br />للمسائل المتعلقة بالستايلات، يرجى الكتابة في <a href="https://www.phpbb.com/community/viewforum.php?f=471">منتدى الستايلات</a> المناسب.<br /><br />إذا كان سؤالك يختص بحزمة معينة، يرجى الكتابة مباشرةً في الموضوع الخاص بتلك الحزمة.</p><h2>الحصول على الدعم</h2><p><a href="https://www.phpbb.com/support/">قسم الدعم</a><br /><a href="https://www.phpbb.com/support/docs/en/3.3/ug/quickstart/">دليل البدء السريع</a><br /><br />لتكون متأكدًا أنك مطلع دائمًا على آخر النسخ والأخبار تابعنا على <a href="https://www.twitter.com/phpbb/">تويتر</a> و <a href="https://www.facebook.com/phpbb/">فيسبوك</a><br /><br />',
+	'SUPPORT_BODY'		=> 'الدعم الكامل سيتم تقديمه للنسخة المستقرة الحالية من phpBB3، مجانًا. هذا يتضمن:</p><ul><li>التركيب</li><li>الإعداد</li><li>الأسئلة التقنية</li><li>المشاكل المتعلقة بالثغرات المحتملة في البرنامج</li><li>الترقية من النسخ المرشحة إلى آخر نسخة مستقرة</li><li>التحويل من phpBB2.0.x إلى phpBB3</li><li>التحويل من أنواع منتديات أخرى إلى phpBB3 (يرجى الاطلاع على <a href="https://www.phpbb.com/community/viewforum.php?f=486">منتدى التحويل</a>)</li></ul><p>نحن نشجع المستخدمين الذين مازالوا يعملون على نسخة تجريبية من phpBB3 أن يقوموا باستبدال نسخهم بتثبيت أحدث نسخة.</p><h2>الإضافات - الستايلات</h2><p>للمسائل المتعلقة بالإضافات، يرجى الكتابة في <a href="https://www.phpbb.com/community/viewforum.php?f=451">منتدى الإضافات</a> المناسب.<br />للمسائل المتعلقة بالستايلات، يرجى الكتابة في <a href="https://www.phpbb.com/community/viewforum.php?f=471">منتدى الستايلات</a> المناسب.<br /><br />إذا كان سؤالك يختص بحزمة معينة، يرجى الكتابة مباشرةً في الموضوع الخاص بتلك الحزمة.</p><h2>الحصول على الدعم</h2><p><a href="https://www.phpbb.com/support/">قسم الدعم</a><br /><a href="https://www.phpbb.com/support/docs/en/3.3/ug/quickstart/">دليل البدء السريع</a><br /><br />لتكون متأكدًا أنك مطلع دائمًا على آخر النسخ والأخبار تابعنا على <a href="https://www.x.com/phpbb/">تويتر</a> و <a href="https://www.facebook.com/phpbb/">فيسبوك</a><br /><br />',
 
 	// License
 	'LICENSE_TITLE'		=> 'الرخصة العامة',
@@ -85,6 +85,7 @@ $lang = array_merge($lang, array(
 
 	'INSTALL_PHPBB_INSTALLED'		=> 'phpBB مثبت فعليًا.',
 	'INSTALL_PHPBB_NOT_INSTALLED'	=> 'phpBB لم يثبت بعد.',
+	'INSTALL_RESTART'				=> 'إعادة التثبيت',
 ));
 
 // Requirements translation
@@ -301,6 +302,7 @@ $lang = array_merge($lang, array(
 	'TASK_CREATE_TABLES'				=> 'إنشاء الجداول',
 
 	// Install data
+	'TASK_ADD_AI_CRAWLERS'		=> 'تسجل زواحف AI',
 	'TASK_ADD_BOTS'				=> 'تسجيل البوتات',
 	'TASK_ADD_LANGUAGES'		=> 'تثبيت اللغات المتوفرة',
 	'TASK_ADD_MODULES'			=> 'تثبيت الموديولات',
@@ -496,6 +498,7 @@ $lang = array_merge($lang, array(
 	// Common converter messages
 	'CONVERT_NOT_EXIST'			=> 'المحول الذي حددته غير موجود',
 	'DEV_NO_TEST_FILE'			=> 'لم تحدد أية قيمة للمتحول test_file في برنامج التحويل. ليس من المفترض مشاهدة هذه الرسالة، الرجاء تبليغ هذه الرسالة إلى مبرمج السكربت',
+	'COULD_NOT_COPY'			=> 'تعذر نسخ الملف <strong>%1$s</strong> إلى <strong>%2$s</strong><br><br>يرجى التأكد من وجود الدليل الهدف ومن أن خادم الويب يمتلك حق الكتابة فيه.',
 	'COULD_NOT_FIND_PATH'		=> 'لا يمكن إيجاد مسار المنتدى الذي حددته، يرجى فحص الإعدادات ثم أعد المحاولة مرة أخرى<br />» المسار الذي حددته هو %s',
 	'CONFIG_PHPBB_EMPTY'		=> 'إعداد متغير phpBB3 لـ "%s" فارغ!',
 

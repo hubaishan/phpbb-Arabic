@@ -156,6 +156,6 @@ $lang = array_merge($lang, array(
 	'VIEWING_PROFILE'		=> 'عرض الملف %s الشخصي',
 	'VIEW_FACEBOOK_PROFILE'	=> 'عرض ملف Facebook',
 	'VIEW_SKYPE_PROFILE'	=> 'عرض ملف Skype',
-	'VIEW_TWITTER_PROFILE'	=> 'عرض ملف Twitter',
+	'VIEW_TWITTER_PROFILE'	=> 'عرض ملف X',
 	'VIEW_YOUTUBE_PROFILE'	=> 'عرض ملف YouTube',
 ));

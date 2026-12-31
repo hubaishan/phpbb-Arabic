@@ -233,6 +233,9 @@ $lang = array_merge($lang, array(
 	'SERVER_CONFIG'				=> 'إعدادات الخادم',
 	'SCRIPT_PATH'				=> 'مسار السكربت',
 	'SCRIPT_PATH_EXPLAIN'		=> 'مسار مجلد phpBB مرتبط بعنوان الموقع، مثال <samp>/phpBB3</samp>',
+
+	// Errors
+	'INST_ERR_MISSING_SERVER_NAME'	=> 'يجب عليك تحديد اسم نطاق.',
 ));
 
 // Default database schema entries...

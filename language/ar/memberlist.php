@@ -140,6 +140,7 @@ $lang = array_merge($lang, array(
 	'USERNAME_BEGINS_WITH'	=> 'الاسم يبدأ بـ',
 	'USER_ADMIN'			=> 'إدارة العضو',
 	'USER_BAN'				=> 'الحظر',
+	'USER_BANNED'			=> 'محظور',
 	'USER_FORUM'			=> 'إحصائيات العضو',
 	'USER_LAST_REMINDED'	=> array(
 		0		=> 'لا توجد تذكيرات مرسلة في الوقت الحالي',

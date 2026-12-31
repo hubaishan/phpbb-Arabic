@@ -130,6 +130,7 @@ $lang = array_merge($lang, array(
 		5	=> '%d مشاركة',
 		),
 	'VIEW_UNREAD_POST'		=> 'المشاركة الأولى غير المقروءة',
+	'VOTE_ALREADY_CAST'		=> 'لقد صوت بالفعل في هذا الاستطلاع',
 	'VOTE_SUBMITTED'		=> 'تسجّل صوتك بنجاح',
 	'VOTE_CONVERTED'		=> 'لا يمكن دمج التصويت بعد عملية التحويل!',
 

@@ -373,9 +373,9 @@ $lang = array_merge($lang, array(
 	'ERROR_MBSTRING_ENCODING_TRANSLATION'			=> 'إعدادات ترميز الحروف الشفافة غير صحيحة',
 	'ERROR_MBSTRING_ENCODING_TRANSLATION_EXPLAIN'	=> '<var>mbstring.encoding_translation</var> يجب أن تكون 0. يمكنك معرفة الإعداد الحالي في صفحة <samp>معلومات PHP</samp>.',
 	'ERROR_MBSTRING_HTTP_INPUT'						=> 'إعدادات HTTP لتحويل الحروف المدخلة غير صحيحة',
-	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var> يجب أن تترك فارغة. يمكنك معرفة الإعداد الحالي في صفحة <samp>معلومات PHP</samp>.',
+	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var> يجب أن تترك فارغة أو تضبط على <samp>UTF-8</samp>. يمكنك التحقق من القيمة الحالية في صفحة <samp>معلومات PHP</samp>.',
 	'ERROR_MBSTRING_HTTP_OUTPUT'					=> 'إعدادات HTTP لتحويل الحروف المخرجة غير صحيحة',
-	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var> يجب أن تترك فارغة. يمكنك معرفة الإعداد الحالي في صفحة <samp>معلومات PHP</samp>.',
+	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var> يجب أن تترك فارغة أو تضبط على <samp>UTF-8</samp>. يمكنك التحقق من القيمة الحالية في صفحة <samp>معلومات PHP</samp>.',
 	'ERROR_DEFAULT_CHARSET'							=> 'الترميز الافتراضي غير مضبوط بشكل صحيح',
 	'ERROR_DEFAULT_CHARSET_EXPLAIN'					=> '<var>default_charset</var> ينبغي أن يضبط إلى <samp>UTF-8</samp>. يمكنك معرفة الإعداد الحالي في صفحة <samp>معلومات PHP</samp>.',
 
